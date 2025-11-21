@@ -1,0 +1,8 @@
+[submodule "packages/glfw"]
+	path = packages/glfw
+	url = https://github.com/glfw/glfw.git
+	branch = master
+[submodule "packages/glm"]
+	path = packages/glm
+	url = https://github.com/icaven/glm.git
+	branch = master
